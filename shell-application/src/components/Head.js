@@ -239,25 +239,25 @@ const MobileMenu = ({ isOpen, setIsOpen, openDropdown, setOpenDropdown, isAuthen
     const signupOptions = [
         {
             label: t("Sign up as Patient"),
-            path: "https://medplas.vercel.app/#/signup",
+            path: process.env.SIGNUP_PATIENT_URL,
             icon: <FiUser className="text-blue-500" />,
             description: "For patients seeking care"
         },
         {
             label: t("Sign up as Doctor"),
-            path: "https://topg255-medplas-wehp.vercel.app/#/signup",
+            path: process.env.SIGNUP_DOCTOR_URL,
             icon: <FaUserMd className="text-green-500" />,
             description: "For medical professionals"
         },
         {
             label: t("Sign up as Clinic"),
-            path: "https://topg255-medplas-h4kr.vercel.app/#/signup",
+            path: process.env.SIGNUP_CLINIC_URL,
             icon: <FaHospital className="text-purple-500" />,
             description: "For medical facilities"
         },
         {
             label: t("Sign up as Ref Doctor"),
-            path: "https://topg255-medplas-s6dy.vercel.app/",
+            path: process.env.SIGNUP_REF_DOCTOR_URL,
             icon: <FaUserTie className="text-orange-500" />,
             description: "For referring physicians"
         }
@@ -266,25 +266,25 @@ const MobileMenu = ({ isOpen, setIsOpen, openDropdown, setOpenDropdown, isAuthen
     const loginOptions = [
         {
             label: t("Login as Patient"),
-            path: "https://medplas.vercel.app/#/login_patient",
+            path: process.env.LOGIN_PATIENT_URL,
             icon: <FiUser className="text-blue-500" />,
             description: "Access patient portal"
         },
         {
             label: t("Login as Doctor"),
-            path: "https://topg255-medplas-wehp.vercel.app/",
+            path: process.env.LOGIN_DOCTOR_URL,
             icon: <FaUserMd className="text-green-500" />,
             description: "Access medical dashboard"
         },
         {
             label: t("Login as Clinic"),
-            path: "https://topg255-medplas-h4kr.vercel.app/",
+            path: process.env.LOGIN_CLINIC_URL,
             icon: <FaHospital className="text-purple-500" />,
             description: "Manage clinic operations"
         },
         {
             label: t("Login as Ref Doctor"),
-            path: "https://topg255-medplas-s6dy.vercel.app/#/login_RefDoctor",
+            path: process.env.LOGIN_REF_DOCTOR_URL,
             icon: <FaUserTie className="text-orange-500" />,
             description: "Referral management"
         }
@@ -576,25 +576,25 @@ const LoginDropdown = ({ openDropdown, setOpenDropdown }) => {
      const signupOptions = [
         {
             label: t("Sign up as Patient"),
-            path: "http://localhost:3021/patient",
+            path: process.env.SIGNUP_PATIENT_URL,
             icon: <FiUser className="text-blue-500" />,
             description: "For patients seeking care"
         },
         {
             label: t("Sign up as Doctor"),
-            path: "http://localhost:3023/?type=doctor",
+            path: process.env.SIGNUP_DOCTOR_URL,
             icon: <FaUserMd className="text-green-500" />,
             description: "For medical professionals"
         },
         {
             label: t("Sign up as Clinic"),
-            path: "http://localhost:3022/?type=clinic",
+            path: process.env.SIGNUP_CLINIC_URL,
             icon: <FaHospital className="text-purple-500" />,
             description: "For medical facilities"
         },
         {
             label: t("Sign up as Ref Doctor"),
-            path: "http://localhost:3024/?type=ref_doctor",
+            path: process.env.SIGNUP_REF_DOCTOR_URL,
             icon: <FaUserTie className="text-orange-500" />,
             description: "For referring physicians"
         }
@@ -603,25 +603,25 @@ const LoginDropdown = ({ openDropdown, setOpenDropdown }) => {
     const loginOptions = [
         {
             label: t("Login as Patient"),
-            path: "http://localhost:3021/#/login_patient",
+            path: process.env.LOGIN_PATIENT_URL,
             icon: <FiUser className="text-blue-500" />,
             description: "Access patient portal"
         },
         {
             label: t("Login as Doctor"),
-            path: "http://localhost:3023/#/login_medecin",
+            path: process.env.LOGIN_DOCTOR_URL,
             icon: <FaUserMd className="text-green-500" />,
             description: "Access medical dashboard"
         },
         {
             label: t("Login as Clinic"),
-            path: "http://localhost:3022/#/login_clinic",
+            path: process.env.LOGIN_CLINIC_URL,
             icon: <FaHospital className="text-purple-500" />,
             description: "Manage clinic operations"
         },
         {
             label: t("Login as Ref Doctor"),
-            path: "http://localhost:3024/#/login_RefDoctor",
+            path: process.env.LOGIN_REF_DOCTOR_URL,
             icon: <FaUserTie className="text-orange-500" />,
             description: "Referral management"
         }
@@ -715,25 +715,25 @@ const SignupDropdown = ({ openDropdown, setOpenDropdown }) => {
      const signupOptions = [
         {
             label: t("Sign up as Patient"),
-            path: "http://localhost:3021/patient",
+            path: process.env.SIGNUP_PATIENT_URL,
             icon: <FiUser className="text-blue-500" />,
             description: "For patients seeking care"
         },
         {
             label: t("Sign up as Doctor"),
-            path: "http://localhost:3023/?type=doctor",
+            path: process.env.SIGNUP_DOCTOR_URL,
             icon: <FaUserMd className="text-green-500" />,
             description: "For medical professionals"
         },
         {
             label: t("Sign up as Clinic"),
-            path: "http://localhost:3022/?type=clinic",
+            path: process.env.SIGNUP_CLINIC_URL,
             icon: <FaHospital className="text-purple-500" />,
             description: "For medical facilities"
         },
         {
             label: t("Sign up as Ref Doctor"),
-            path: "http://localhost:3024/?type=ref_doctor",
+            path: process.env.SIGNUP_REF_DOCTOR_URL,
             icon: <FaUserTie className="text-orange-500" />,
             description: "For referring physicians"
         }
@@ -1129,10 +1129,10 @@ export const Curved = () => {
             label: "Specialties",
             hasDropdown: true,
             options: [
-                { label: t("Plastic surgery"), path: "http://localhost:3031/", icon: <FaCut className="text-blue-500" /> },
+                { label: t("Plastic surgery"), path: process.env.PLASTIC_URL, icon: <FaCut className="text-blue-500" /> },
                 {
                     label: t("Dentistry"),
-                    path: "http://localhost:3070/",
+                    path: process.env.DENTEST_URL,
                     icon: <FaTooth className="text-blue-500" />,
                     onClick: () => {
                         const accessToken = localStorage.getItem("accessToken");
@@ -1150,11 +1150,11 @@ export const Curved = () => {
                         setTimeout(() => clearInterval(interval), 4000);
                     }
                 },
-                { label: t("IVF"), path: "https://topg255-medplas-drj5.vercel.app/", icon: <FaBaby className="text-blue-500" /> },
+                { label: t("IVF"), path: process.env.IVF_URL, icon: <FaBaby className="text-blue-500" /> },
                 { label: t("Healthy holiday"), path: "http://localhost:3030/", icon: <FaClinicMedical className="text-blue-500" /> },
                 {
                     label: t("Hair transplant"),
-                    path: "https://topg255-medplas-q77k.vercel.app/",
+                    path: process.env.HAIR_URL,
                     icon: <FaCut className="text-blue-500" />,
                     onClick: () => {
                         const accessToken = localStorage.getItem("accessToken");

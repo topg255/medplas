@@ -26,10 +26,10 @@ export const Footer = () => {
 
     // Tableau des spécialités avec leurs liens correspondants
      const specialties = [
-        { name: "Plastic Surgery", path: "http://localhost:3031/" },
-        { name: "Dentistry", path: "http://localhost:3070/" },
-        { name: "Hair Transplant", path: "http://localhost:3028/" },
-        { name: "IVF", path: "http://localhost:3029/" },
+        { name: "Plastic Surgery", path: process.env.PLASTIC_URL },
+        { name: "Dentistry", path: process.env.DENTEST_URL },
+        { name: "Hair Transplant", path: process.env.HAIR_URL },
+        { name: "IVF", path: process.env.IVF_URL },
         { name: "Healthy Holiday", path: "http://localhost:3030/" },
     ];
 

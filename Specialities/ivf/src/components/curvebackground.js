@@ -22,7 +22,7 @@ const PAGE_CONFIG = {
   description: "Our fertility specialists provide cutting-edge IVF treatments with high success rates and compassionate care.",
   videoSrc: URL('https://res.cloudinary.com/dk8b4jqbb/video/upload/v1766050089/vc_wivnrd.mp4'),
   nextPage: "http://localhost:3030/",
-  prevPage: "http://localhost:3070/"
+  prevPage: process.env.DENTEST_URL
 };
 
 export const CurvedBackground = () => {

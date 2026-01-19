@@ -24,11 +24,11 @@ const menuItems = [
         label: "Specialties",
         hasDropdown: true,
         options: [
-            { label: "Plastic surgery", path: "http://localhost:3031/", icon: <FaCut className="text-blue-500" /> },
-            { label: "Dentistry", path: "http://localhost:3070/", icon: <FaTooth className="text-blue-500" /> },
-            { label: "IVF", path: "http://localhost:3029/", icon: <FaBaby className="text-blue-500" /> },
+            { label: "Plastic surgery", path: process.env.PLASTIC_URL, icon: <FaCut className="text-blue-500" /> },
+            { label: "Dentistry", path: process.env.DENTEST_URL, icon: <FaTooth className="text-blue-500" /> },
+            { label: "IVF", path: process.env.IVF_URL, icon: <FaBaby className="text-blue-500" /> },
             { label: "Healthy holiday", path: "http://localhost:3030/", icon: <FaClinicMedical className="text-blue-500" /> },
-            { label: "Hair transplant", path: "http://localhost:3028/", icon: <FaCut className="text-blue-500" /> }
+            { label: "Hair transplant", path: process.env.HAIR_URL, icon: <FaCut className="text-blue-500" /> }
         ]
     },
     {

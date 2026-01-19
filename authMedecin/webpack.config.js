@@ -1,6 +1,7 @@
 const HtmlWebPackPlugin = require("html-webpack-plugin");
 const { ModuleFederationPlugin } = require('webpack').container;
 const path = require("path");
+require('dotenv').config()
 
 const htmlPlugin = new HtmlWebPackPlugin({
     template: "./public/index.html",
@@ -11,7 +12,7 @@ module.exports = {
   mode: 'development', 
   devServer: {
     static: path.join(__dirname, 'dist'),
-    port: 3023,
+    port: Number(process.env.AUTH_DOCTOR_PORT) || 3023,
     historyApiFallback: {
         index: '/public/index.html',
     },

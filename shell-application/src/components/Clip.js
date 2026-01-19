@@ -27,10 +27,10 @@ const menuItems = [
         label: t('Specialties'),
         hasDropdown: true,
         options: [
-            { label: t("Plastic surgery"), path: "http://localhost:3031/", icon: <FaCut className="text-blue-500" /> },
+            { label: t("Plastic surgery"), path: process.env.PLASTIC_URL, icon: <FaCut className="text-blue-500" /> },
             {
                 label: "Dentistry",
-                path: "http://localhost:3070/",
+                path: process.env.DENTEST_URL,
                 icon: <FaTooth className="text-blue-500" />,
                 onClick: () => {
                     // Récupérer les tokens et données utilisateur depuis localStorage
@@ -58,11 +58,11 @@ const menuItems = [
                     setTimeout(() => clearInterval(interval), 4000);
                 }
             },
-            { label: "IVF", path: "https://topg255-medplas-drj5.vercel.app/", icon: <FaBaby className="text-blue-500" /> },
+            { label: "IVF", path: process.env.IVF_URL, icon: <FaBaby className="text-blue-500" /> },
             { label: "Healthy holiday", path: "http://localhost:3030/", icon: <FaClinicMedical className="text-blue-500" /> },
             {
                 label: "Hair transplant",
-                path: "https://topg255-medplas-q77k.vercel.app/",
+                path: process.env.HAIR_URL,
                 icon: <FaCut className="text-blue-500" />,
                 onClick: () => {
                     // Récupérer les tokens et données utilisateur depuis localStorage
@@ -242,10 +242,10 @@ export const StaggeredDropDown = () => {
             label: t('Specialties'),
             hasDropdown: true,
             options: [
-                { label: t("Plastic surgery"), path: "http://localhost:3031/", icon: <FaCut className="text-blue-500" /> },
+                { label: t("Plastic surgery"), path: process.env.PLASTIC_URL, icon: <FaCut className="text-blue-500" /> },
                 {
                     label: "Dentistry",
-                    path: "http://localhost:3070/",
+                    path: process.env.DENTEST_URL,
                     icon: <FaTooth className="text-blue-500" />,
                     onClick: () => {
                         // Récupérer les tokens et données utilisateur depuis localStorage
@@ -273,11 +273,11 @@ export const StaggeredDropDown = () => {
                         setTimeout(() => clearInterval(interval), 4000);
                     }
                 },
-                { label: "IVF", path: "https://topg255-medplas-drj5.vercel.app/", icon: <FaBaby className="text-blue-500" /> },
+                { label: "IVF", path: process.env.IVF_URL, icon: <FaBaby className="text-blue-500" /> },
                 { label: "Healthy holiday", path: "http://localhost:3030/", icon: <FaClinicMedical className="text-blue-500" /> },
                 {
                     label: "Hair transplant",
-                    path: "https://topg255-medplas-q77k.vercel.app/",
+                    path: process.env.HAIR_URL,
                     icon: <FaCut className="text-blue-500" />,
                     onClick: () => {
                         // Récupérer les tokens et données utilisateur depuis localStorage

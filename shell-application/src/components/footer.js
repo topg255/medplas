@@ -29,10 +29,10 @@ export const Footer = () => {
 
     // Tableau des spécialités avec leurs liens correspondants
     const specialties = [
-        { name: t('plastic_surgery'), path: "http://localhost:3031/" },
-        { name: t('dentistry'), path: "http://localhost:3070/" },
-        { name: t('hair_transplant'), path: "https://topg255-medplas-q77k.vercel.app/" },
-        { name: t('ivf'), path: "https://topg255-medplas-drj5.vercel.app/" },
+        { name: t('plastic_surgery'), path: process.env.PLASTIC_URL },
+        { name: t('dentistry'), path: process.env.DENTEST_URL },
+        { name: t('hair_transplant'), path: process.env.HAIR_URL },
+        { name: t('ivf'), path: process.env.IVF_URL },
         { name: t('healthy_holiday'), path: "http://localhost:3030/" },
     ];
 

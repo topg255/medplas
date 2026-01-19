@@ -23,8 +23,8 @@ export const Sidebar = ({ activeView, onViewChange }) => {
     { id: 'mes-rendezvous', label: 'Reclamation', icon: Clock },
     { id: 'estimations', label: 'Estimations', icon: Calculator },
   ];
-  const navigte = (url) => {
-    window.location.href ="http://localhost:3021/#/login_patient";
+  const navigate = (url) => {
+    window.location.href = process.env.LOGIN_PATIENT_URL;
   }
   const onLogout = () => {
     localStorage.clear();

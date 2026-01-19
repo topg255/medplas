@@ -1,29 +1,31 @@
 const HtmlWebPackPlugin = require("html-webpack-plugin");
 const { ModuleFederationPlugin } = require('webpack').container;
 const path = require("path");
+require('dotenv').config()
+
 
 const htmlPlugin = new HtmlWebPackPlugin({
-    template: "./public/index.html",
-    filename: "./index.html",
+  template: "./public/index.html",
+  filename: "./index.html",
 });
 
 module.exports = {
-  mode: 'development', 
+  mode: 'development',
   devServer: {
     static: path.join(__dirname, 'dist'),
-    port: 3021,
+    port: Number(process.env.AUTH_PORT) || 3021,
     historyApiFallback: true,
   },
   resolve: {
     fallback: {
-        process: require.resolve("process/browser")
+      process: require.resolve("process/browser")
     }
   },
-  
+
   module: {
     rules: [
       {
-        test: /\.js$/, 
+        test: /\.js$/,
         exclude: /node_modules/,
         use: {
           loader: 'babel-loader', // Utilise babel-loader pour transpiler le JavaScript
@@ -34,7 +36,7 @@ module.exports = {
         test: /\.css$/, // Applique cette règle aux fichiers .css
         use: [
           'style-loader', // Injecte les styles dans le DOM
-          'css-loader', 
+          'css-loader',
           'postcss-loader'  // Traduit CSS en CommonJS
         ],
       },
@@ -66,11 +68,11 @@ module.exports = {
   plugins: [
     htmlPlugin,
     new ModuleFederationPlugin({
-        name: 'auth',
-        filename: "remoteEntry.js",
-        remotes: {
-          ivf: "auth@http://localhost:3021/remoteEntry.js"
-        }
+      name: 'auth',
+      filename: "remoteEntry.js",
+      remotes: {
+        ivf: "auth@http://localhost:3021/remoteEntry.js"
+      }
     })
   ]
 };

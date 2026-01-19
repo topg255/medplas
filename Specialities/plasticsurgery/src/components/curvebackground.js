@@ -21,7 +21,7 @@ const PAGE_CONFIG = {
   title: "plastic surgery services", // Ex: "Plastic Surgery Services"
   description: "Our dedicated team delivers personalized, innovative healthcare with compassion. Combining cutting-edge technology with patient-centered care for your well-being.",
   videoSrc: URL('https://res.cloudinary.com/dk8b4jqbb/video/upload/v1766049343/6998180-hd_1920_1080_25fps_id7tjy.mp4  '), // Changer la vidéo pour chaque page
-  nextPage: "http://localhost:3070/", // Lien vers la page suivante
+  nextPage: process.env.DENTEST_URL, // Lien vers la page suivante
 };
 
 export const CurvedBackground = () => {
